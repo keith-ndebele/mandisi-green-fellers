@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.wrangler/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+# large media — host these elsewhere
+*.mp4
